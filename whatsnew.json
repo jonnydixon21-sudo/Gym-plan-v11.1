@@ -1,6 +1,6 @@
 {
-  "v": "11 Dec 2026 (a)",
-  "msg": "Rep range fix: workouts now use the exercise's rep range when you add it",
+  "v": "11 Dec 2026 (b)",
+  "msg": "App moves on to the new day if left open overnight",
   "by": "Jonny",
-  "at": "2026-12-11T12:35:09Z"
+  "at": "2026-12-11T13:05:32Z"
 }
