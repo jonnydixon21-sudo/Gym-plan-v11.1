@@ -1,6 +1,6 @@
 {
-  "v": "18 Dec 2026 (a)",
-  "msg": "Exercises can be opened during a workout (below it on Gym)",
+  "v": "18 Dec 2026 (b)",
+  "msg": "Workout: next set's reps can't be more than the set before at the same weight",
   "by": "Jonny",
-  "at": "2026-12-18T14:48:11Z"
+  "at": "2026-12-18T14:55:00Z"
 }
